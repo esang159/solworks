@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T08:49:07+09:00",
+ "updated_at": "2026-12-29T08:50:30+09:00",
  "keywords": [
   "창업",
   "R&D",
@@ -10,8 +10,490 @@
   "바우처",
   "스마트"
  ],
- "errors": [],
+ "errors": [
+  "bizinfo: <urlopen error timed out>",
+  "kstartup: <urlopen error timed out>"
+ ],
  "items": [
+  {
+   "id": "ntis:3d2e9490f155",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 AI 기반 해사안전 재난·재해 관리시스템 구축사업 신규과제 선정계획 공고",
+   "org": "해양수산부 · 해양수산과학기술진흥원",
+   "category": "국가R&D · 접수예정",
+   "start": "2027-01-15",
+   "end": "2027-01-29",
+   "posted": "2026-12-28",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025680&bsnsYyDetail=2027&sorgnBsnsCd=S051778&bsnsAncmSn=1&chngRcveDeFro=2027/01/15&chngRcveDeTo=2027/01/29",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "개별공고 · 본공고",
+   "contact": "02-3460-0335",
+   "budget": "25억 원",
+   "first_seen": "2026-12-29",
+   "matched": [
+    "AI"
+   ]
+  },
+  {
+   "id": "ntis:9e8c4f07766d",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년 반려동물난치성질환극복기술개발사업 시행계획 공고(본연구,사업화연구)",
+   "org": "농림축산식품부 · 농림식품기술기획평가원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "posted": "2026-12-28",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025684&bsnsYyDetail=2027&sorgnBsnsCd=S050986&bsnsAncmSn=1&chngRcveDeFro=2026/12/28&chngRcveDeTo=2026/12/29",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "061-338-9755",
+   "budget": "3.8억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": []
+  },
+  {
+   "id": "ntis:1b1647566868",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년 농업생명자원국가관리기관 운영과제",
+   "org": "농촌진흥청 · 농촌진흥청",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-28",
+   "end": "2027-01-26",
+   "posted": "2026-12-28",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025682&bsnsYyDetail=2027&sorgnBsnsCd=S001316&bsnsAncmSn=1&chngRcveDeFro=2026/12/28&chngRcveDeTo=2027/01/26",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "063-238-0746,063-238-0775",
+   "budget": "43.2억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": []
+  },
+  {
+   "id": "ntis:ed139d46e70f",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 제1차 백신실용화기술개발사업단 신규지원 대상과제 공고",
+   "org": "보건복지부 · 한국보건산업진흥원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-28",
+   "end": "2027-01-26",
+   "posted": "2026-12-28",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025857&bsnsYyDetail=2027&sorgnBsnsCd=S003481&bsnsAncmSn=1&chngRcveDeFro=2026/12/28&chngRcveDeTo=2027/01/26",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "02-2228-0338,02-2228-0339",
+   "budget": "18.8억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": []
+  },
+  {
+   "id": "iris:1bebc59fbbf7",
+   "source": "IRIS",
+   "kind": "연구과제",
+   "title": "2027년도 북극항로 운항선 추진발전시스템의 안전환경 기술개발 및 실증사업 신규과제 선정계획 공고",
+   "org": "해양수산부 · 해양수산과학기술진흥원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-28",
+   "end": "2027-02-05",
+   "posted": "2026-12-28",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025881&ancmPrg=ancmIng",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "지정공모",
+   "contact": "",
+   "first_seen": "2026-12-29",
+   "matched": []
+  },
+  {
+   "id": "iris:d62fbda2f98a",
+   "source": "IRIS",
+   "kind": "연구과제",
+   "title": "2026년도 기술사업화지원사업 「농식품 우수·융복합기술 창업활성화 지원」후속연구",
+   "org": "농림축산식품부 · 농림식품기술기획평가원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-28",
+   "end": "2027-01-06",
+   "posted": "2026-12-28",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025878&ancmPrg=ancmIng",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "분야공모",
+   "contact": "",
+   "first_seen": "2026-12-29",
+   "matched": [
+    "창업"
+   ]
+  },
+  {
+   "id": "ntis:0ea218aaf63b",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 암정복추진연구개발사업 신규과제 공모(RFP2)",
+   "org": "보건복지부 · 국립암센터",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-22",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025679&bsnsYyDetail=2027&sorgnBsnsCd=S003326&bsnsAncmSn=5&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "031-920-1082,031-920-1083,031-920-1084,031-920-1085",
+   "budget": "13.5억 원",
+   "first_seen": "2026-12-29",
+   "matched": []
+  },
+  {
+   "id": "ntis:22966f2c22a3",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 암정복추진연구개발사업 신규과제 공모(RFP1-1)",
+   "org": "보건복지부 · 국립암센터",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-22",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025679&bsnsYyDetail=2027&sorgnBsnsCd=S003326&bsnsAncmSn=6&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "개별공고 · 본공고",
+   "contact": "031-920-1082,031-920-1083,031-920-1084,031-920-1085",
+   "budget": "1.3억 원",
+   "first_seen": "2026-12-29",
+   "matched": []
+  },
+  {
+   "id": "ntis:e3e0e039a27b",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 암정복추진연구개발사업 신규과제 공모(RFP1-2)",
+   "org": "보건복지부 · 국립암센터",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-22",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025679&bsnsYyDetail=2027&sorgnBsnsCd=S003326&bsnsAncmSn=4&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "개별공고 · 본공고",
+   "contact": "031-920-1082,031-920-1083,031-920-1084,031-920-1085",
+   "budget": "1.3억 원",
+   "first_seen": "2026-12-29",
+   "matched": []
+  },
+  {
+   "id": "ntis:cf815c30a7d7",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 암정복추진연구개발사업 신규과제 공모(RFP1-9, 지정공모)",
+   "org": "보건복지부 · 국립암센터",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-22",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025679&bsnsYyDetail=2027&sorgnBsnsCd=S003326&bsnsAncmSn=3&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "개별공고 · 본공고",
+   "contact": "031-920-1082,031-920-1083,031-920-1084,031-920-1085",
+   "budget": "1.3억 원",
+   "first_seen": "2026-12-29",
+   "matched": []
+  },
+  {
+   "id": "ntis:786c8b20b06d",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 암정복추진연구개발사업 신규과제 공모(RFP1-3 ~ 1-8)",
+   "org": "보건복지부 · 국립암센터",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-22",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025679&bsnsYyDetail=2027&sorgnBsnsCd=S003326&bsnsAncmSn=2&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "031-920-1082,031-920-1083,031-920-1084,031-920-1085",
+   "budget": "7.5억 원",
+   "first_seen": "2026-12-29",
+   "matched": []
+  },
+  {
+   "id": "ntis:b32c73224204",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 암정복추진연구개발사업 신규과제 공모(RFP3)",
+   "org": "보건복지부 · 국립암센터",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-22",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025679&bsnsYyDetail=2027&sorgnBsnsCd=S003326&bsnsAncmSn=1&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "031-920-1082,031-920-1083,031-920-1084,031-920-1085",
+   "budget": "12.5억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": []
+  },
+  {
+   "id": "ntis:23aa8c58f09f",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 치매의료기술연구개발사업 1차 신규과제 공모",
+   "org": "과학기술정보통신부 · 한국연구재단",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-26",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025797&bsnsYyDetail=2027&sorgnBsnsCd=S051200&bsnsAncmSn=1&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/26",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "042-869-7755",
+   "budget": "49.5억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": []
+  },
+  {
+   "id": "ntis:30465090e93a",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 바이오·의료기술개발 사업 신규과제 제 1차 공모",
+   "org": "과학기술정보통신부 · 한국연구재단",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-26",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025683&bsnsYyDetail=2027&sorgnBsnsCd=S048924&bsnsAncmSn=1&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/26",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "042-869-7758,042-869-7772,042-869-7826",
+   "budget": "3,310.8억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": []
+  },
+  {
+   "id": "ntis:56b5e83de1cd",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년 AI 기반 항만 안전관리 플랫폼 개발 사업 신규과제 선정계획 공고",
+   "org": "해양수산부 · 해양수산과학기술진흥원",
+   "category": "국가R&D · 접수예정",
+   "start": "2027-01-14",
+   "end": "2027-01-28",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025737&bsnsYyDetail=2027&sorgnBsnsCd=S051825&bsnsAncmSn=1&chngRcveDeFro=2027/01/14&chngRcveDeTo=2027/01/28",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "개별공고 · 본공고",
+   "contact": "02-3460-4000",
+   "budget": "10억 원",
+   "first_seen": "2026-12-29",
+   "matched": [
+    "AI"
+   ]
+  },
+  {
+   "id": "ntis:a05202a52392",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 제1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고 안내",
+   "org": "보건복지부 · 한국보건산업진흥원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-25",
+   "posted": "2026-12-24",
+   "url": "https://www.htdream.kr/main/pubAmt/addPubAmtView2.do?pbanId=9034",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "000-0000-0000",
+   "budget": "47.2억 원",
+   "first_seen": "2026-12-29",
+   "matched": []
+  },
+  {
+   "id": "ntis:1e92924522c9",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년 피지컬 AI 기반 스마트항만 자율하역 기술개발 신규과제 선정계획 공고",
+   "org": "해양수산부 · 해양수산과학기술진흥원",
+   "category": "국가R&D · 접수예정",
+   "start": "2027-01-14",
+   "end": "2027-01-28",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025717&bsnsYyDetail=2027&sorgnBsnsCd=S051782&bsnsAncmSn=1&chngRcveDeFro=2027/01/14&chngRcveDeTo=2027/01/28",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "개별공고 · 본공고",
+   "contact": "02-3460-0336",
+   "budget": "29.2억 원",
+   "first_seen": "2026-12-29",
+   "matched": [
+    "AI",
+    "스마트"
+   ]
+  },
+  {
+   "id": "ntis:09b9022f2de3",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "조선해양 분야 중장기 RD 로드맵 고도화를 위한 기술수요조사",
+   "org": "산업통상부 · 한국산업기술기획평가원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-14",
+   "posted": "2026-12-24",
+   "url": "https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?prgmId=XPG201010000&sbjtPlnnAncmId=001051",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 수요조사",
+   "contact": "1544-6633",
+   "budget": "",
+   "first_seen": "2026-12-29",
+   "matched": []
+  },
+  {
+   "id": "ntis:a390d110c818",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "2027년도 첨단모달리티 CMC 기반기술 개발 및 활용지원 사업 신규과제 제 1차 공모",
+   "org": "과학기술정보통신부 · 한국연구재단",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-24",
+   "end": "2027-01-26",
+   "posted": "2026-12-24",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025757&bsnsYyDetail=2027&sorgnBsnsCd=S052061&bsnsAncmSn=1&chngRcveDeFro=2026/12/24&chngRcveDeTo=2027/01/26",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "개별공고 · 본공고",
+   "contact": "042-869-7752,042-869-7775,042-869-7827",
+   "budget": "152억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": []
+  },
+  {
+   "id": "ntis:f59844295276",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "'K-방산기술 기반 스마트 산불 정밀타격 기술개발' 사업 2027년도 신규과제 선정계획 공고",
+   "org": "산림청 · 한국임업진흥원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-23",
+   "end": "2027-01-22",
+   "posted": "2026-12-23",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025519&bsnsYyDetail=2027&sorgnBsnsCd=S051901&bsnsAncmSn=1&chngRcveDeFro=2026/12/23&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "042-719-1412",
+   "budget": "110억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": [
+    "스마트"
+   ]
+  },
+  {
+   "id": "ntis:a2ccbf462275",
+   "source": "NTIS",
+   "kind": "연구과제",
+   "title": "'AI 기반 바이오 데이터·소재 통합·활용 지원' 사업 2027년도 신규과제 선정계획 공고",
+   "org": "산림청 · 한국임업진흥원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-23",
+   "end": "2027-01-22",
+   "posted": "2026-12-23",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025517&bsnsYyDetail=2027&sorgnBsnsCd=S051906&bsnsAncmSn=1&chngRcveDeFro=2026/12/23&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "통합공고 · 본공고",
+   "contact": "042-719-1440",
+   "budget": "34.2억 원",
+   "first_seen": "2026-12-29",
+   "also": [
+    "IRIS"
+   ],
+   "matched": [
+    "AI"
+   ]
+  },
   {
    "id": "iris:e2d3de653d1b",
    "source": "IRIS",
@@ -36,6 +518,30 @@
    "id": "ntis:34d7300eedad",
    "source": "NTIS",
    "kind": "연구과제",
+   "title": "'산림 지식재산 기반 유레카 기술개발' 사업 2027년도 신규과제 선정계획 공고",
+   "org": "산림청 · 한국임업진흥원",
+   "category": "국가R&D · 접수중",
+   "start": "2026-12-23",
+   "end": "2027-01-22",
+   "posted": "2026-12-23",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025520&bsnsYyDetail=2027&sorgnBsnsCd=S050823&bsnsAncmSn=1&chngRcveDeFro=2026/12/23&chngRcveDeTo=2027/01/22",
+   "summary": "",
+   "target": "",
+   "regions": [],
+   "age": "",
+   "how": "개별공고 · 본공고",
+   "contact": "042-719-1415",
+   "budget": "6억 원",
+   "first_seen": "2026-12-28",
+   "also": [
+    "IRIS"
+   ],
+   "matched": []
+  },
+  {
+   "id": "ntis:9f641b3477c3",
+   "source": "NTIS",
+   "kind": "연구과제",
    "title": "'산림산업 작업자 안전확보 기술개발' 사업 2027년도 신규과제 선정계획 공고",
    "org": "산림청 · 한국임업진흥원",
    "category": "국가R&D · 접수중",
@@ -57,7 +563,7 @@
    "matched": []
   },
   {
-   "id": "ntis:9f641b3477c3",
+   "id": "ntis:024ae5f319e2",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "'AI 기반 임도 설계 및 유지관리 최적화 기술개발' 사업 2027년도 신규과제 선정계획 공고",
@@ -83,7 +589,7 @@
    ]
   },
   {
-   "id": "ntis:024ae5f319e2",
+   "id": "ntis:8141e0b0a9d8",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 제1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고_(2027)국내 바이오의약품 원부자재 품질 인증 기반 구축(RD)",
@@ -104,7 +610,7 @@
    "matched": []
   },
   {
-   "id": "ntis:8141e0b0a9d8",
+   "id": "ntis:d44bbdee88eb",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 제1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고_(2027)AI·디지털기반 스마트식품안전관리 활성화 지원(RD)",
@@ -129,7 +635,7 @@
    ]
   },
   {
-   "id": "ntis:d44bbdee88eb",
+   "id": "ntis:0023f1615abf",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 제1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고_(2027)화장품 글로벌 규제대응 안전성 평가기술 개발(RD)",
@@ -153,7 +659,7 @@
    "matched": []
   },
   {
-   "id": "ntis:0023f1615abf",
+   "id": "ntis:d6149cad2a48",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 과학기술정보통신부 기초연구사업(집단연구) 신규과제 공모",
@@ -174,7 +680,7 @@
    "matched": []
   },
   {
-   "id": "ntis:d6149cad2a48",
+   "id": "ntis:1dd1fdded0bc",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 국립보건연구원 신규 연구용역과제(학술) 입찰 통합공고",
@@ -195,7 +701,7 @@
    "matched": []
   },
   {
-   "id": "ntis:1dd1fdded0bc",
+   "id": "ntis:9876d23045c8",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "국가 통합 바이오 빅데이터 구축 사업 2대 사업단장 공고",
@@ -216,7 +722,7 @@
    "matched": []
   },
   {
-   "id": "ntis:9876d23045c8",
+   "id": "ntis:32cc4973817e",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년 착수 민군겸용기술개발사업 주관연구개발기관 선정을 위한 연구개발계획서 공모",
@@ -237,7 +743,7 @@
    "matched": []
   },
   {
-   "id": "ntis:32cc4973817e",
+   "id": "ntis:4d0927238026",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 범부처재생의료기술개발사업 신규지원 대상과제 공고",
@@ -258,7 +764,7 @@
    "matched": []
   },
   {
-   "id": "ntis:4d0927238026",
+   "id": "ntis:25fd706806fa",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 미래연구센터(FRC-M) 신규과제 공모_(2027)미래연구센터(FRC-M)",
@@ -279,7 +785,7 @@
    "matched": []
   },
   {
-   "id": "ntis:25fd706806fa",
+   "id": "ntis:59590af04f05",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 미래연구센터(FRC-R) 신규과제 공모_(2027)미래연구센터(FRC-R)",
@@ -300,7 +806,7 @@
    "matched": []
   },
   {
-   "id": "ntis:59590af04f05",
+   "id": "ntis:8c6c6cb81203",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 미래연구센터(FRC-S) 신규과제 공모_(2027)미래연구센터(FRC-S)",
@@ -321,7 +827,7 @@
    "matched": []
   },
   {
-   "id": "ntis:8c6c6cb81203",
+   "id": "ntis:f76afee343f7",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 미래연구센터(FRC-X) 신규과제 공모_(2027)미래연구센터(FRC-X)",
@@ -342,7 +848,7 @@
    "matched": []
   },
   {
-   "id": "ntis:f76afee343f7",
+   "id": "ntis:64fe7f099b4a",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 기초연구실(혁신형) 신규과제 공모_(2027)기초연구실(혁신형) 신규",
@@ -363,7 +869,7 @@
    "matched": []
   },
   {
-   "id": "ntis:64fe7f099b4a",
+   "id": "ntis:5b578a9c211b",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 기초연구실(심화형) 신규과제 공모_(2027)기초연구실(심화형) 신규",
@@ -384,7 +890,7 @@
    "matched": []
   },
   {
-   "id": "ntis:5b578a9c211b",
+   "id": "ntis:3999d10b90b1",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)지역맞춤형 오존 관리 기술개발사업",
@@ -407,7 +913,7 @@
    "matched": []
   },
   {
-   "id": "ntis:3999d10b90b1",
+   "id": "ntis:9491c5acda41",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)하수관로 기인 지반침하 예측 기술개발사업",
@@ -430,7 +936,7 @@
    "matched": []
   },
   {
-   "id": "ntis:9491c5acda41",
+   "id": "ntis:72121ff9325b",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)화학사고 조기감지 및 신속 현장대응지원 기술개발사업",
@@ -453,7 +959,7 @@
    "matched": []
   },
   {
-   "id": "ntis:72121ff9325b",
+   "id": "ntis:fa6b832b0a7f",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)메탄 배출 모니터링 핵심 기술개발사업",
@@ -476,7 +982,7 @@
    "matched": []
   },
   {
-   "id": "ntis:fa6b832b0a7f",
+   "id": "ntis:06107e3e86c0",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)환경RD 사업화 촉진 기술개발사업",
@@ -499,7 +1005,7 @@
    "matched": []
   },
   {
-   "id": "ntis:06107e3e86c0",
+   "id": "ntis:89530943c7d5",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)전자폐기물 희토류 자석 회수 및 재활용 기술개발사업",
@@ -522,7 +1028,7 @@
    "matched": []
   },
   {
-   "id": "ntis:89530943c7d5",
+   "id": "ntis:e92b35434ee5",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)LFP 배터리 순환이용 기술개발사업",
@@ -545,7 +1051,7 @@
    "matched": []
   },
   {
-   "id": "ntis:e92b35434ee5",
+   "id": "ntis:6dd930a7e03c",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)K-순환경제 리본 프로젝트",
@@ -568,7 +1074,7 @@
    "matched": []
   },
   {
-   "id": "ntis:6dd930a7e03c",
+   "id": "ntis:c129592e7aaf",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)규제대응 수처리 기술개발사업",
@@ -591,7 +1097,7 @@
    "matched": []
   },
   {
-   "id": "ntis:c129592e7aaf",
+   "id": "ntis:3ef7aadf5deb",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)차세대 초순수 생산·공급 및 자립형 생산공정 기술개발사업",
@@ -614,7 +1120,7 @@
    "matched": []
   },
   {
-   "id": "ntis:3ef7aadf5deb",
+   "id": "ntis:0116a14b28b2",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)국가 NDC 달성 기여를 위한 토양기반 환경기술개발사업",
@@ -637,7 +1143,7 @@
    "matched": []
   },
   {
-   "id": "ntis:0116a14b28b2",
+   "id": "ntis:a07144760406",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)기후변화 적응 수재해 관리 기술개발사업",
@@ -660,7 +1166,7 @@
    "matched": []
   },
   {
-   "id": "ntis:a07144760406",
+   "id": "ntis:b933b4978a12",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)미래변화 대응 수자원 안정성 확보 기술개발사업",
@@ -683,7 +1189,7 @@
    "matched": []
   },
   {
-   "id": "ntis:b933b4978a12",
+   "id": "ntis:cd22838c015f",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)하수관로 기인 지반침하 대응 기술개발사업",
@@ -706,7 +1212,7 @@
    "matched": []
   },
   {
-   "id": "ntis:cd22838c015f",
+   "id": "ntis:eebb98f989ac",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)현장수요 맞춤형 환경분야 실용화 촉진 기술개발",
@@ -729,7 +1235,7 @@
    "matched": []
   },
   {
-   "id": "ntis:eebb98f989ac",
+   "id": "ntis:8c26ac19711b",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)탄소의 사회적 비용 관리기반 핵심 기술개발사업",
@@ -752,7 +1258,7 @@
    "matched": []
   },
   {
-   "id": "ntis:8c26ac19711b",
+   "id": "ntis:892eea61623a",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)VOCs 저감을 위한 친환경 도장·인쇄 기술개발사업",
@@ -775,7 +1281,7 @@
    "matched": []
   },
   {
-   "id": "ntis:892eea61623a",
+   "id": "ntis:1fdfb9402ad1",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)비시험기반 화학물질 유해성 예측 기술개발사업",
@@ -798,7 +1304,7 @@
    "matched": []
   },
   {
-   "id": "ntis:1fdfb9402ad1",
+   "id": "ntis:1e1a1ca36a0f",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년 CVC대중견중소기업협력(RD) 2단계 사업 공고",
@@ -815,32 +1321,6 @@
    "how": "개별공고 · 본공고",
    "contact": "02-6009-3634",
    "budget": "10억 원",
-   "first_seen": "2026-12-28",
-   "also": [
-    "IRIS"
-   ],
-   "matched": []
-  },
-  {
-   "id": "ntis:1e1a1ca36a0f",
-   "source": "NTIS",
-   "kind": "연구과제",
-   "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)반도체·디스플레이 산업 F-gas 저감기술 고도화 기술개발사업",
-   "org": "기후에너지환경부 · 한국환경산업기술원",
-   "category": "국가R&D · 접수중",
-   "start": "2026-12-18",
-   "end": "2027-01-18",
-   "posted": "2026-12-18",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025417&bsnsYyDetail=2027&sorgnBsnsCd=S051861&bsnsAncmSn=1&chngRcveDeFro=2026/12/18&chngRcveDeTo=2027/01/18",
-   "summary": "",
-   "target": "",
-   "regions": [
-    "경기"
-   ],
-   "age": "",
-   "how": "통합공고 · 본공고",
-   "contact": "02-2284-1342,02-2284-1348",
-   "budget": "37.8억 원",
    "first_seen": "2026-12-28",
    "also": [
     "IRIS"
@@ -1276,86 +1756,6 @@
    "contact": "023986422",
    "first_seen": "2026-12-25",
    "kind": "지원사업",
-   "matched": []
-  },
-  {
-   "id": "iris:4ad44d892865",
-   "source": "IRIS",
-   "kind": "연구과제",
-   "title": "2027년도 치매의료기술연구개발사업 1차 신규과제 공모",
-   "org": "과학기술정보통신부 · 한국연구재단",
-   "category": "국가R&D · 접수중",
-   "start": "2026-12-24",
-   "end": "2027-01-26",
-   "posted": "2026-12-24",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025797&ancmPrg=ancmIng",
-   "summary": "",
-   "target": "",
-   "regions": [],
-   "age": "",
-   "how": "품목지정공모",
-   "contact": "",
-   "first_seen": "2026-12-25",
-   "matched": []
-  },
-  {
-   "id": "iris:b37cb0dbb5e3",
-   "source": "IRIS",
-   "kind": "연구과제",
-   "title": "2027년도 첨단모달리티 CMC 기반기술 개발 및 활용지원 사업 신규과제 제 1차 공모",
-   "org": "과학기술정보통신부 · 한국연구재단",
-   "category": "국가R&D · 접수중",
-   "start": "2026-12-24",
-   "end": "2027-01-26",
-   "posted": "2026-12-24",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025757&ancmPrg=ancmIng",
-   "summary": "",
-   "target": "",
-   "regions": [],
-   "age": "",
-   "how": "분야공모",
-   "contact": "",
-   "first_seen": "2026-12-25",
-   "matched": []
-  },
-  {
-   "id": "iris:9941a0de2f2d",
-   "source": "IRIS",
-   "kind": "연구과제",
-   "title": "2027년도 바이오·의료기술개발 사업 신규과제 제 1차 공모",
-   "org": "과학기술정보통신부 · 한국연구재단",
-   "category": "국가R&D · 접수중",
-   "start": "2026-12-24",
-   "end": "2027-01-26",
-   "posted": "2026-12-24",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025683&ancmPrg=ancmIng",
-   "summary": "",
-   "target": "",
-   "regions": [],
-   "age": "",
-   "how": "분야공모,품목지정공모",
-   "contact": "",
-   "first_seen": "2026-12-25",
-   "matched": []
-  },
-  {
-   "id": "iris:e4454fdf7ede",
-   "source": "IRIS",
-   "kind": "연구과제",
-   "title": "2027년도 암정복추진연구개발사업 신규과제 공모",
-   "org": "보건복지부 · 국립암센터",
-   "category": "국가R&D · 접수중",
-   "start": "2026-12-24",
-   "end": "2027-01-22",
-   "posted": "2026-12-24",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025679&ancmPrg=ancmIng",
-   "summary": "",
-   "target": "",
-   "regions": [],
-   "age": "",
-   "how": "자유공모,지정공모,품목지정공모",
-   "contact": "",
-   "first_seen": "2026-12-25",
    "matched": []
   },
   {
@@ -1891,70 +2291,9 @@
    "first_seen": "2026-12-24",
    "matched": [
     "창업"
-   ]
-  },
-  {
-   "id": "iris:7f728dc07bb2",
-   "source": "IRIS",
-   "kind": "연구과제",
-   "title": "'산림 지식재산 기반 유레카 기술개발' 사업 2027년도 신규과제 선정계획 공고",
-   "org": "산림청 · 한국임업진흥원",
-   "category": "국가R&D · 접수중",
-   "start": "2026-12-23",
-   "end": "2027-01-22",
-   "posted": "2026-12-23",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025520&ancmPrg=ancmIng",
-   "summary": "",
-   "target": "",
-   "regions": [],
-   "age": "",
-   "how": "품목지정공모",
-   "contact": "",
-   "first_seen": "2026-12-24",
-   "matched": []
-  },
-  {
-   "id": "iris:28d7c5e11bde",
-   "source": "IRIS",
-   "kind": "연구과제",
-   "title": "'K-방산기술 기반 스마트 산불 정밀타격 기술개발' 사업 2027년도 신규과제 선정계획 공고",
-   "org": "산림청 · 한국임업진흥원",
-   "category": "국가R&D · 접수중",
-   "start": "2026-12-23",
-   "end": "2027-01-22",
-   "posted": "2026-12-23",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025519&ancmPrg=ancmIng",
-   "summary": "",
-   "target": "",
-   "regions": [],
-   "age": "",
-   "how": "지정공모",
-   "contact": "",
-   "first_seen": "2026-12-24",
-   "matched": [
-    "스마트"
-   ]
-  },
-  {
-   "id": "iris:fadbbfac4acd",
-   "source": "IRIS",
-   "kind": "연구과제",
-   "title": "'AI 기반 바이오 데이터·소재 통합·활용 지원' 사업 2027년도 신규과제 선정계획 공고",
-   "org": "산림청 · 한국임업진흥원",
-   "category": "국가R&D · 접수중",
-   "start": "2026-12-23",
-   "end": "2027-01-22",
-   "posted": "2026-12-23",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025517&ancmPrg=ancmIng",
-   "summary": "",
-   "target": "",
-   "regions": [],
-   "age": "",
-   "how": "지정공모",
-   "contact": "",
-   "first_seen": "2026-12-24",
-   "matched": [
-    "AI"
+   ],
+   "also": [
+    "NTIS"
    ]
   },
   {
@@ -3043,23 +3382,25 @@
    "matched": []
   },
   {
-   "id": "ntis:3257548bd771",
+   "id": "ntis:5dbc589de9f0",
    "source": "NTIS",
    "kind": "연구과제",
-   "title": "2027년도 스케일업 기술사업화 프로그램 2단계(RD지원) 신규과제 공고_선정 공고",
-   "org": "산업통상부 · 한국산업기술진흥원",
+   "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고_(2027)반도체·디스플레이 산업 F-gas 저감기술 고도화 기술개발사업",
+   "org": "기후에너지환경부 · 한국환경산업기술원",
    "category": "국가R&D · 접수중",
-   "start": "2026-12-16",
-   "end": "2027-01-08",
-   "posted": "2026-12-16",
-   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025337&bsnsYyDetail=2027&sorgnBsnsCd=S048661&bsnsAncmSn=1&chngRcveDeFro=2026/12/16&chngRcveDeTo=2026/12/31",
+   "start": "2026-12-18",
+   "end": "2027-01-18",
+   "posted": "2026-12-18",
+   "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025417&bsnsYyDetail=2027&sorgnBsnsCd=S051861&bsnsAncmSn=1&chngRcveDeFro=2026/12/18&chngRcveDeTo=2027/01/18",
    "summary": "",
    "target": "",
-   "regions": [],
+   "regions": [
+    "경기"
+   ],
    "age": "",
-   "how": "개별공고 · 본공고",
-   "contact": "02-6009-3636,02-6009-3934",
-   "budget": "10억 원",
+   "how": "통합공고 · 본공고",
+   "contact": "02-2284-1342,02-2284-1348",
+   "budget": "37.8억 원",
    "first_seen": "2026-12-22",
    "also": [
     "IRIS"
@@ -3067,7 +3408,7 @@
    "matched": []
   },
   {
-   "id": "ntis:5dbc589de9f0",
+   "id": "ntis:3257548bd771",
    "source": "NTIS",
    "kind": "연구과제",
    "title": "2027년도 스케일업 기술사업화 프로그램 2단계(RD지원) 신규과제 공고_선정 공고",
@@ -6328,28 +6669,6 @@
    ]
   },
   {
-   "id": "bizinfo:9be1ea986056",
-   "source": "기업마당",
-   "title": "[경남] 함안군 2026년 신중년 내일이음 50+사업 참여기업 모집 수정 공고",
-   "org": "경상남도",
-   "category": "인력",
-   "start": "2026-06-29",
-   "end": "2026-12-14",
-   "posted": "2026-12-11",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128344",
-   "summary": "40세 이상 64세 이하 중장년 구직자를 고용하는 기업에 고용장려금을 지원하여 중장년 일자리 창출 및 인력난 해소를 위한「2026년 신중년 내일이음 50+사업」 참여기업 모집을 다음과 같이 공고합니다. ☞&nbsp;주민등록상 주소를 경남도에 둔 40세 이상 64세 이하 중장년 구직자를 ’26. 1. 1. 이후 신규 채용한 함안군 소재 중소ㆍ중견기업 ①&nbsp;사업신청일 기준 함안군 소재 중소ㆍ중견기업(중소기업기본법 제2조, 중견기업법 제2조에 따른 기업) ②&nbsp;사업신청일 기준, 상시근로자 5인 이상 ③&nbsp;’26. 1",
-   "target": "중소기업",
-   "regions": [
-    "경남"
-   ],
-   "age": "",
-   "how": "이메일 접수 (sbdkhi@korea.kr)",
-   "contact": "함안군 경제기업과 일자리담당 055-580-2683",
-   "first_seen": "2026-12-12",
-   "kind": "지원사업",
-   "matched": []
-  },
-  {
    "id": "bizinfo:085f235d6f6e",
    "source": "기업마당",
    "title": "2026년 IP담보대출연계 지식재산평가지원사업 변경 공고",
@@ -6989,31 +7308,6 @@
    "first_seen": "2026-12-11",
    "kind": "지원사업",
    "matched": []
-  },
-  {
-   "id": "bizinfo:9616d5b77531",
-   "source": "기업마당",
-   "title": "[전남광주] 2026년 아태 AI 특화지구조성 올인원 AI 사업화지원(투자지원 및 해외수요처발굴지원 프로그램) 참여기업 추가모집 공고",
-   "org": "전남광주통합특별시",
-   "category": "기술",
-   "start": "2026-12-08",
-   "end": "2026-12-14",
-   "posted": "2026-12-09",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128317",
-   "summary": "광주정보문화산업진흥원은 「ALL-IN-ONE AI HUB 조성사업」의 일환으로 지역 AIㆍAX 기업의 투자유치 역량 강화와 해외시장 진출을 지원하기 위해 「올인원 AI 사업화지원」 참여기업을 다음과 같이 모집하오니 관심 있는 기업의 많은 신청 바랍니다. ☞&nbsp;공고일 기준 전남광주지역에 본사ㆍ지사ㆍ연구소 또는 사업장을 보유한&nbsp;기업으로서, 다음 중 하나에 해당하는 기업 - AI 핵심기술 또는 AI 기반 제품ㆍ서비스를 개발ㆍ사업화하는 기업 - 제조 등 산업현장의 문제해결을 위한 AI 전환(AX) 솔루션을 보유한 기업 - ",
-   "target": "중소기업",
-   "regions": [
-    "광주",
-    "전남"
-   ],
-   "age": "",
-   "how": "이메일 접수 (jihye308@gicon.or.kr)",
-   "contact": "광주정보문화산업진흥원 디지털혁신본부 창업도약팀 062-610-2455, jihye308@gicon.or.kr",
-   "first_seen": "2026-12-11",
-   "kind": "지원사업",
-   "matched": [
-    "AI"
-   ]
   },
   {
    "id": "bizinfo:c8f662e44409",
@@ -9417,28 +9711,6 @@
    "matched": []
   },
   {
-   "id": "bizinfo:84ee929062b4",
-   "source": "기업마당",
-   "title": "[서울] 강북구 착한가격업소 지정 신청 공고",
-   "org": "서울특별시",
-   "category": "경영",
-   "start": "2026-12-03",
-   "end": "2026-12-14",
-   "posted": "2026-12-03",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128252",
-   "summary": "우리구의 물가 안정을 위하여 개인서비스업소 중 타 업소와 차별화된 다양한 서비스와 저렴한 가격으로 물가안정에 이바지하는 업소를 선정하여 착한가격업소로 지정하고자 아래와 같이 신청공고 합니다. ☞&nbsp;강북구 관내 외식업 및 기타 개인서비스업(이ㆍ미용업, 세탁업, 숙박업 등) ☞「착한가격업소」지정서 및 표찰 부착 - 맞춤형 물품비용 지원(종량제봉투, 식자재, 위생용품 등), 소모성 물품 지원 ※ 인센티브 지원 금액 및 물품지원 품목은 변경될 수 있음&nbsp;",
-   "target": "중소기업",
-   "regions": [
-    "서울"
-   ],
-   "age": "",
-   "how": "방문, 이메일, 팩스 접수 - 접수처 : 강북구청 지역경제과(도봉로 323(용신빌딩) 2층) - 이메일 : 2018010487@gangbuk.go.kr - 팩스 : 02-901-5523 ※ 이메일, 팩스 접수 후 담당자에게 전화 요망(02-901-6454)",
-   "contact": "강북구청 지역경제과 02-901-6454",
-   "first_seen": "2026-12-04",
-   "kind": "지원사업",
-   "matched": []
-  },
-  {
    "id": "bizinfo:d4201256169c",
    "source": "기업마당",
    "title": "[경남] 진주시 2027년 청년창업농 맞춤형 지원사업 신청 공고",
@@ -9485,30 +9757,6 @@
    "matched": []
   },
   {
-   "id": "bizinfo:88ce71cf6bc6",
-   "source": "기업마당",
-   "title": "[경남] 2027년 프랑스 파리 복합소재 및 신소재 박람회 참가 지원사업 참가업체 모집 공고",
-   "org": "경상남도",
-   "category": "수출",
-   "start": "2026-12-01",
-   "end": "2026-12-14",
-   "posted": "2026-12-03",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128247",
-   "summary": "도내 수출 유망 중소기업을 대상으로 「2027 프랑스 파리 복합소재 및 신소재 박람회 (JEC WORLD 2027)」에 참가할 업체를 아래와 같이 모집하오니, 참가를 희망하는 업체는 신청하여 주시기 바랍니다. ☞&nbsp;도내 나노융합산업 관련 수출 중소기업 ※ 품목 : 나노복합소재(카본섬유, 유리섬유, 3D 프린터 등) ☞ 프랑스 파리 복합소재 및 신소재 박람회 기업부스 지원, 국내ㆍ외 나노융합기업 간 현장 B2B 미팅 운영 지원 - 임차료(장치비 포함), 통역료 50%, 편도 항공료(1사 1인), 브로슈어 제작, 물류비 지원 등",
-   "target": "중소기업",
-   "regions": [
-    "경남"
-   ],
-   "age": "",
-   "how": "온라인 접수 (경상남도 해외마케팅 사업지원시스템)",
-   "contact": "경상남도 국제통상과 055-211-3183 / 경남테크노파크 055-351-4053",
-   "first_seen": "2026-12-04",
-   "kind": "지원사업",
-   "matched": [
-    "수출"
-   ]
-  },
-  {
    "id": "bizinfo:ed5c3169df53",
    "source": "기업마당",
    "title": "2026년 12월 문화산업특화보증 공고",
@@ -9550,30 +9798,6 @@
    "first_seen": "2026-12-04",
    "kind": "지원사업",
    "matched": []
-  },
-  {
-   "id": "bizinfo:386244649308",
-   "source": "기업마당",
-   "title": "[강원] 강릉시 2027년 청년어촌정착지원 사업 모집 공고",
-   "org": "강원특별자치도",
-   "category": "창업",
-   "start": "2026-11-25",
-   "end": "2026-12-14",
-   "posted": "2026-12-03",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128244",
-   "summary": "창업 초기 청년 수산업 경영인의 안정적인 어촌 정착을 지원하여 어촌 이탈을 방지하고 우수한 청년인력의 어촌 유치로 어촌 활성화를 도모하는 「2027년도 청년어촌정착지원」 사업 시행지침에 의거 아래와 같이 신청자 모집을 공고하오니, 기한 내 신청하여 주시기 바랍니다. ☞&nbsp;만 40세 미만 수산업경영 3년 이하의 청년어업인(예정자 포함) 중 자격 요건 및 사업 계획서 등을 평가하여 대상자로 선정한 자 - 연령 : 만18세 이상 ~ 만40세 미만(1987. 1. 1. ~ 2009 12. 31. 출생자) - 거주지 : 수산업 경영기",
-   "target": "창업벤처",
-   "regions": [
-    "강원"
-   ],
-   "age": "",
-   "how": "방문 접수 - 접수처 : 강릉시 해양수산과",
-   "contact": "강릉시 해양수산과 수산정책팀 033-640-5375",
-   "first_seen": "2026-12-04",
-   "kind": "지원사업",
-   "matched": [
-    "창업"
-   ]
   },
   {
    "id": "bizinfo:325725f3d0fc",
@@ -9723,30 +9947,6 @@
    "age": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
    "how": "",
    "contact": "050713772652",
-   "first_seen": "2026-12-04",
-   "kind": "지원사업",
-   "matched": [
-    "창업"
-   ]
-  },
-  {
-   "id": "kstartup:6ba8d4a5bc30",
-   "source": "K-Startup",
-   "title": "문경시 1인 창조기업 지원센터 입주기업 모집 공고",
-   "org": "문경시1인창조기업지원센터장",
-   "category": "시설ㆍ공간ㆍ보육",
-   "start": "2026-12-01",
-   "end": "2026-12-14",
-   "posted": "2026-12-01",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179927",
-   "summary": "문경시농업기술센터가 주관하고 문경대학교산학협력단이 참여하여 운영하는 『문경시 1인 창조기업 지원센터』에서는 아래와 같이 신규 입주기업을 모집하오니 창의적인 아이디어를 보유한 (예비)창업자 분들의 많은 신청 바랍니다.",
-   "target": "대학생,일반인,1인 창조기업",
-   "regions": [
-    "경북"
-   ],
-   "age": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-   "how": "",
-   "contact": "0545522322",
    "first_seen": "2026-12-04",
    "kind": "지원사업",
    "matched": [
@@ -10193,46 +10393,6 @@
    "matched": []
   },
   {
-   "id": "bizinfo:c028de330493",
-   "source": "기업마당",
-   "title": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국금형산업진흥회)",
-   "org": "산업통상부",
-   "category": "수출",
-   "start": "2026-11-30",
-   "end": "2026-12-14",
-   "posted": "2026-12-01",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128210",
-   "summary": "KOTRA와 (사)한국금형산업진흥회는 2027년 6월 16일(수) ~ 6월 18일(금) (3일간) 일본 도쿄에서 개최되는 ‘2027 일본 도쿄 기계 요소 기술 전시회(Manufacturing World Tokyo)’의 한국관 참가기업을 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞&nbsp;2027 일본 도쿄 기계 요소 기술 전시회(Manufacturing World Tokyo)’의 한국관에 참가를 원하는 기업 -&nbsp;전시품목 : 금형, 가공, 베어링, 기계부품, 공작기계, 시험&amp;측정장비, 3D프린터, ",
-   "target": "중소기업",
-   "regions": [],
-   "age": "",
-   "how": "아래 3가지 절차를 모두 완료해야 최종 신청 완료로 간주 (1) 온라인 신청 (KOTRA 무역투자24(www.kotra.or.kr) 또는 글로벌전시플랫폼(www.gep.or.kr)) (2) 신청서류 이메일 제출 ((사)한국금형산업진흥회 hj.jang@moldmecca.com) (3) 참가 신청금 납부",
-   "contact": "(전시회 관련 문의) (사)한국금형산업진흥회 062-945-2217, hj.jang@moldmecca.com (신청 오류 문의) KOTRA 해외전시팀 02-3460-7299 (KOTRA 무역투자 24사이트 회원가입ㆍ로그인 관련 문의) KOTRA 고객전략팀 1600-7119",
-   "first_seen": "2026-12-02",
-   "kind": "지원사업",
-   "matched": []
-  },
-  {
-   "id": "bizinfo:2cdd833cc54d",
-   "source": "기업마당",
-   "title": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국베어링산업협회)",
-   "org": "산업통상부",
-   "category": "수출",
-   "start": "2026-11-30",
-   "end": "2026-12-14",
-   "posted": "2026-12-01",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128209",
-   "summary": "KOTRA와 한국베어링산업협회는 2027년 6월 16일(수) ~ 6월 18일(금) (3일간) 일본 도쿄에서 개최되는 ‘2027 일본 도쿄 기계 요소 기술 전시회(Manufacturing World Tokyo)’의 한국관 참가기업을 아래와 같이 모집하오니 관심 기업들의 많은 신청 바랍니다. ☞&nbsp;2027 일본 도쿄 기계 요소 기술 전시회(Manufacturing World Tokyo)’의 한국관에 참가를 원하는 기업 -&nbsp;전시품목 : 베어링, 모터, 스크류 등 기계요소 및 기계, 장비, 산업기술, 자동화 기술, 의료기기",
-   "target": "중소기업",
-   "regions": [],
-   "age": "",
-   "how": "아래 3가지 절차를 모두 완료해야 최종 신청 완료로 간주 (1) 온라인 신청 (KOTRA 무역투자24(www.kotra.or.kr) 또는 글로벌전시플랫폼(www.gep.or.kr)) (2) 신청서류 이메일 제출 (한국베어링산업협회 koreabearing@daum.net) (3) 참가 신청금 납부",
-   "contact": "(전시회 관련 문의) 한국베어링산업협회 02-784-1705, koreabearing@daum.net (신청 오류 문의) KOTRA 해외전시팀 02-3460-7299 (KOTRA 무역투자 24사이트 회원가입ㆍ로그인 관련 문의) KOTRA 고객전략팀 1600-7119",
-   "first_seen": "2026-12-02",
-   "kind": "지원사업",
-   "matched": []
-  },
-  {
    "id": "bizinfo:1166fa5643c4",
    "source": "기업마당",
    "title": "[경기] 평택시 청년창업 특례보증 및 이차보전 지원 변경 공고",
@@ -10644,28 +10804,6 @@
    ]
   },
   {
-   "id": "kstartup:fa2890c4417f",
-   "source": "K-Startup",
-   "title": "2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고",
-   "org": "씨엔티테크(주)",
-   "category": "사업화",
-   "start": "2026-11-30",
-   "end": "2026-12-14",
-   "posted": "2026-11-30",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911",
-   "summary": "헥토파이낸셜과 씨엔티테크가 함께하는 오픈이노베이션 밋업 프로그램에 참여할 유망 창업기업을 모집합니다. 헥토파이낸셜과 함께 국내외 금융 산업을 선도해 나갈 스타트업의 많은 신청 바랍니다.",
-   "target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-   "regions": [],
-   "age": "7년미만",
-   "how": "",
-   "contact": "0231520924",
-   "first_seen": "2026-12-01",
-   "kind": "지원사업",
-   "matched": [
-    "창업"
-   ]
-  },
-  {
    "id": "kstartup:6ff2dc940ff4",
    "source": "K-Startup",
    "title": "앤틀러코리아 인셉션 프로그램 9기 모집",
@@ -10686,26 +10824,6 @@
    "matched": [
     "창업"
    ]
-  },
-  {
-   "id": "kstartup:5865b76058c6",
-   "source": "K-Startup",
-   "title": "dcamp global Gateway x GENDA Capital",
-   "org": "재단법인 은행권청년창업재단",
-   "category": "멘토링ㆍ컨설팅ㆍ교육",
-   "start": "2026-11-23",
-   "end": "2026-12-14",
-   "posted": "2026-11-23",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891",
-   "summary": "엔터테인먼트 분야에서 일본 진출과 투자 유치를 준비하는 스타트업을 모집합니다. 디캠프는 일본 GENDA 그룹의 투자사 GENDA Capital과 함께 Gateway 프로그램을 운영합니다. 온라인 및 대면 투자 상담을 통해 사업의 성장성과 시장성, 투자 및 협업 가능성을 검토합니다. 공간 DX, IP와 콘텐츠, 팬 비즈니스, 엔터테인먼트 기술 및 SaaS 분야 스타트업의 많은 지원 바랍니다.",
-   "target": "일반기업",
-   "regions": [],
-   "age": "1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-   "how": "",
-   "contact": "0220301125",
-   "first_seen": "2026-12-01",
-   "kind": "지원사업",
-   "matched": []
   },
   {
    "id": "ntis:7c20b94b8fd0",
@@ -10817,28 +10935,6 @@
    "matched": [
     "창업"
    ]
-  },
-  {
-   "id": "bizinfo:0a338e0ac65f",
-   "source": "기업마당",
-   "title": "[경기] 남부권 2026년 4차 중소기업 개발생산판로 맞춤형 지원사업 통합 공고",
-   "org": "경기도",
-   "category": "기술",
-   "start": "2026-11-27",
-   "end": "2026-12-14",
-   "posted": "2026-11-27",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128175",
-   "summary": "경기도경제과학진흥원에서 수원시, 화성시, 오산시, 평택시, 안성시 중소기업을 대상으로 「2026년 4차 중소기업 개발생산판로 맞춤형 지원사업 통합공고」를 실시 하오니 관심있는 기업의 많은 관심과 참여를 바랍니다. ☞ 사업비 출연 시ㆍ군 소재 2025년도 연매출 120억원 이하 중소기업으로, 아래의 각 호에 해당하는 기업(중소기업 범위 기준(중소기업기본법 제2조 및 같은 법 시행령 제3조) ① 지방세 완납기업으로 본사 또는 공장이 사업비 출현 시ㆍ군 내 소재한 기업 (※ 수원시, 화성시, 오산시, 평택시, 안성시) ② 제조업 또는 지",
-   "target": "중소기업",
-   "regions": [
-    "경기"
-   ],
-   "age": "",
-   "how": "온라인 접수(경기기업비서) - (특허, 실용신안, 디자인, 상표) 국내외 : https://egbiz.or.kr/pd/57847.do - 국내외 전시박람회 : https://egbiz.or.kr/pd/57848.do - 시험분석 지원 : https://egbiz.or.kr/pd/57849.do",
-   "contact": "경기도경제과학진흥원 남부거점센터 031-672-3588",
-   "first_seen": "2026-11-28",
-   "kind": "지원사업",
-   "matched": []
   },
   {
    "id": "bizinfo:da70a110d473",
@@ -11129,30 +11225,6 @@
    ]
   },
   {
-   "id": "bizinfo:31baa64ee67d",
-   "source": "기업마당",
-   "title": "[부산] 강서구 2027년 청년어촌정착지원 신청 공고",
-   "org": "부산광역시",
-   "category": "창업",
-   "start": "2026-11-25",
-   "end": "2026-12-14",
-   "posted": "2026-11-26",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128135",
-   "summary": "「수산업ㆍ어촌 발전 기본법」제15조 및 「귀농어ㆍ귀촌 활성화 및 지원에 관한 법률」제7조 등에 따라 창업 초기 청년 수산업 경영인의 안정적인 어촌 정착을 지원을 위한 ‘2027년 청년어촌정착지원사업’사업대상자 모집을 위하여 아래와 같이 공고합니다. ☞&nbsp;신청자격 및 요건을 만족하는 만 40세 미만 수산업경영 3년 이하의 강서구 청년어업인(예정자 포함) - 연령 : 2027년 기준 만 18세 이상 ~ 만 40세 미만(1987. 1. 1. ~ 2009. 12. 31. 출생자) - 거주지 : 강서구에 수산업 경영기반을 마련하고 실",
-   "target": "창업벤처",
-   "regions": [
-    "부산"
-   ],
-   "age": "",
-   "how": "방문 접수 - 접수처 : 부산 강서구청 해양수산과(별관 4층)",
-   "contact": "부산 강서구청 해양수산과 051-970-4501",
-   "first_seen": "2026-11-27",
-   "kind": "지원사업",
-   "matched": [
-    "창업"
-   ]
-  },
-  {
    "id": "bizinfo:efe47943fe39",
    "source": "기업마당",
    "title": "[경남] 남해군 2027년 청년 창업농 맞춤형 지원사업 신청 공고",
@@ -11197,30 +11269,6 @@
    "first_seen": "2026-11-26",
    "kind": "지원사업",
    "matched": []
-  },
-  {
-   "id": "bizinfo:418266863d0f",
-   "source": "기업마당",
-   "title": "[강원] 삼척시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
-   "org": "강원특별자치도",
-   "category": "창업",
-   "start": "2026-11-24",
-   "end": "2026-12-14",
-   "posted": "2026-11-25",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128125",
-   "summary": "창업 초기 청년 어업인들의 안정적인 어촌 정착을 지원하여 우수한 청년인력의 어촌 유치로 어촌 활성화를 도모하기 위한 2027년 청년어촌정착지원사업 대상자를 모집 공고합니다. ☞ 만 40세 미만 수산업경영(어업, 양식업, 유통업, 가공업, 해양레저관광업 등 포함) 3년 이하의 청년어업인(예정자 포함) - (연령) 사업 시행연도 기준 만 18세 이상~만 40세 미만 (1987. 1. 1. ~ 2009. 12. 31. 출생자) - (거주지) 수산업 경영기반 삼척시에 실제 거주(주민등록 포함) - (어업 및 양식업 경영 경력) 어업 및 양",
-   "target": "창업벤처",
-   "regions": [
-    "강원"
-   ],
-   "age": "",
-   "how": "방문 접수 - 접수처 : 삼척시 해양수산과(별관 1층)",
-   "contact": "삼척시청 해양수산과 033-570-3412",
-   "first_seen": "2026-11-26",
-   "kind": "지원사업",
-   "matched": [
-    "창업"
-   ]
   },
   {
    "id": "bizinfo:c8ea511aaa4b",
@@ -11452,31 +11500,6 @@
    "matched": []
   },
   {
-   "id": "bizinfo:9a35628a7889",
-   "source": "기업마당",
-   "title": "[경남] 창원시 2026년 3차 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업 연장 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
-   "org": "산업통상부",
-   "category": "기술",
-   "start": "2026-11-23",
-   "end": "2026-12-14",
-   "posted": "2026-11-24",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128091",
-   "summary": "산업통상부「AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업」을 통해 창원시가 지원하는 2026년 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업을 안내하오니 관심있는 기업들의 많은 참여 바랍니다. ☞ 관내 의료ㆍ바이오 산업을 영위하고 있는 기업 혹은 전환 예정 전ㆍ후방 기업 - 창원시 관내 주사업장(본사, 공장, 연구소)을 보유한 법인기업 - 접수마감일 기준 창업 후 1년이상 경과하고 6개월 이상 납세 등 창원에서 업력이 있는 기업 - 의료바이오 산업 유관 전ㆍ후방(예비) 기업 ☞ 의료기기 부품 모듈 국산화 및 기술개발",
-   "target": "중소기업",
-   "regions": [
-    "경남"
-   ],
-   "age": "",
-   "how": "온라인 접수(창원산업진흥원)",
-   "contact": "창원산업진흥원 055-716-8772 / horang@cwip.or.kr, hw3473@cwip.or.kr",
-   "first_seen": "2026-11-25",
-   "kind": "연구과제",
-   "matched": [
-    "창업",
-    "AI"
-   ]
-  },
-  {
    "id": "bizinfo:b9e7f425577e",
    "source": "기업마당",
    "title": "2027년 스마트공장 구축지원사업 모집 공고",
@@ -11588,26 +11611,6 @@
    "matched": [
     "창업"
    ]
-  },
-  {
-   "id": "bizinfo:1e6f9314e55a",
-   "source": "기업마당",
-   "title": "2027년 마이데이터 중계 인프라 운영 지원사업 공모",
-   "org": "개인정보보호위원회",
-   "category": "기술",
-   "start": "2026-11-23",
-   "end": "2026-12-14",
-   "posted": "2026-11-23",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128075",
-   "summary": "개인정보보호위원회와 한국인터넷진흥원은 국내 마이데이터 제도 및 이종 산업 간 연계체계의 안정적 운영을 위하여 2027년 마이데이터 중계 인프라 운영 지원사업의 참가기업 및 기관을 모집하오니 많은 참여 바랍니다. ☞「개인정보 보호법 시행령」제42조의9제1항제1호에 따라 중계&nbsp;전문기관으로 지정되어 중계 인프라를 운영 중인 기업 또는 기관 ☞ 중계전문기관 운영 업무 수행에 필요한 운영비용 지원&nbsp; -「개인정보 보호법」제35조의2에 따른 개인정보 전송 요구권에 따라 마이데이터의 중계 업무를 수행하고, 마이데이터 유관 사업 ",
-   "target": "중소기업",
-   "regions": [],
-   "age": "",
-   "how": "온라인 접수 (KISA전자계약시스템)",
-   "contact": "한국인터넷진흥원 마이데이터운영팀 061-820-2685, rkdwnsrn5@kisa.or.kr",
-   "first_seen": "2026-11-24",
-   "kind": "지원사업",
-   "matched": []
   },
   {
    "id": "bizinfo:e737047aa05c",
@@ -12118,74 +12121,6 @@
    "age": "",
    "how": "이메일 접수 (lin9958@korea.kr)",
    "contact": "광주광역시 일가정양립지원본부 직장맘지원센터 062-613-7982",
-   "first_seen": "2026-11-17",
-   "kind": "지원사업",
-   "matched": []
-  },
-  {
-   "id": "bizinfo:827ec058745b",
-   "source": "기업마당",
-   "title": "2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 수주전시 단체관(멀티쇼룸) 모집 공고",
-   "org": "서울특별시",
-   "category": "내수",
-   "start": "2026-11-25",
-   "end": "2026-12-14",
-   "posted": "2026-11-16",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127944",
-   "summary": "글로벌 진출 역량을 갖춘 국내 패션브랜드를 발굴하고 세계적인 브랜드로 육성하여 고부가가치 패션산업의 활성화를 도모하고자 추진하는 2027년 춘계 서울패션위크 트레이드쇼(수주전시)에 참가를 희망하는 멀티쇼룸을 다음과 같이 공개 모집하오니 많은 관심과 참여를 바랍니다. ☞&nbsp;국내 패션 브랜드 기업 - 중소기업(소공인 포함) - 국내 의류ㆍ액세서리(가방, 수제화 등)※ 브랜드 5개 이상 취급&nbsp; ※ (국내 브랜드) 사업자 국내외 구분 없음. 단, 국외 사업자는 한국 국적자에 한함 ※ (의류ㆍ액세서리 브랜드) 아동복, 웨딩복",
-   "target": "중소기업",
-   "regions": [
-    "서울"
-   ],
-   "age": "",
-   "how": "이메일 접수 (sfwinfo@seoul.go.kr)",
-   "contact": "서울시 경제실 뷰티패션산업과 패션산업팀 02-2133-8771, 8789 / sfwinfo@seoul.go.kr",
-   "first_seen": "2026-11-17",
-   "kind": "지원사업",
-   "matched": []
-  },
-  {
-   "id": "bizinfo:76d4e84fc39d",
-   "source": "기업마당",
-   "title": "[경남] 진주시 2026년 중소기업 단체 수출보험료 지원사업 추가 모집 공고",
-   "org": "경상남도",
-   "category": "금융",
-   "start": "2026-11-13",
-   "end": "2026-12-14",
-   "posted": "2026-11-16",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127943",
-   "summary": "관내 수출중소기업의 수출 보험 가입절차를 간소화하고, 수출 거래 시 발생할 수 있는 대금 미회수 위험에 대한 불안감을 해소하여 적극적으로 해외진출을 할 수 있도록 2026년 상반기 진주시 중소기업 단체 수출보험료 지원사업을 아래와 같이 추가 공고합니다. ☞ Local 수출실적을 제외한 전년도(또는 최근1년간) 수출실적 USD 30백만불 이하이며 본사 또는 지사(공장)이 진주시에 소재하는 중소기업 ☞&nbsp;단체보험료 전액 지원 - 보험종목 : 단기수출보험(단체보험)",
-   "target": "중소기업",
-   "regions": [
-    "경남"
-   ],
-   "age": "",
-   "how": "※ 보험심사 담당자와 협의 후 팩스 또는 이메일 접수 - 접수처 : (51430) 창원시 성산구 중앙대로 257 경남무역회관 5층 - 이메일 : pjh01061@ksure.or.kr - 팩스 : 02-6234-1443",
-   "contact": "한국무역보험공사 경남지역본부 055-286-9394",
-   "first_seen": "2026-11-17",
-   "kind": "지원사업",
-   "matched": [
-    "수출"
-   ]
-  },
-  {
-   "id": "bizinfo:b532ab6d5e4d",
-   "source": "기업마당",
-   "title": "2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 개별 브랜드 모집 공고",
-   "org": "서울특별시",
-   "category": "내수",
-   "start": "2026-11-25",
-   "end": "2026-12-14",
-   "posted": "2026-11-16",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127942",
-   "summary": "글로벌 진출 역량을 갖춘 국내 패션브랜드를 발굴하고 세계적인 브랜드로 육성하여 고부가가치 패션산업의 활성화를 도모하고자 추진하는 2027년 춘계 서울패션위크 트레이드쇼에 참가를 희망하는 패션브랜드를 다음과 같이 공개 모집하오니 많은 관심과 참여를 바랍니다. ☞&nbsp;국내 패션 브랜드 기업 - 사업자 국내외 구분 없음. 단, 국외 사업자는 한국 국적자에 한함 - 중소기업(소공인 포함) - 의류, 액세서리(가방, 수제화 등) 제조업체 - 의류 및 액세서리 독립 브랜드 1년 이상 운영, 공고일 기준 1년 이상 (’25. 11. 13.",
-   "target": "중소기업",
-   "regions": [
-    "서울"
-   ],
-   "age": "",
-   "how": "온라인 접수 (트레이드쇼 누리집)",
-   "contact": "서울시 경제실 뷰티패션산업과 패션산업팀 02-2133-8771, 8789 / sfwinfo@seoul.go.kr",
    "first_seen": "2026-11-17",
    "kind": "지원사업",
    "matched": []
@@ -12940,26 +12875,6 @@
    "age": "",
    "how": "이메일 접수 (bik@djbea.or.kr)",
    "contact": "대전일자리경제진흥원 사회적경제지원팀 042-632-3732, 3734 / bik@djbea.or.kr",
-   "first_seen": "2026-11-10",
-   "kind": "지원사업",
-   "matched": []
-  },
-  {
-   "id": "kstartup:c7585171bda1",
-   "source": "K-Startup",
-   "title": "2026년 8회차 지식재산권 무료 초청교육 수요조사",
-   "org": "한국특허정보원",
-   "category": "창업교육",
-   "start": "2026-11-09",
-   "end": "2026-12-14",
-   "posted": "2026-11-09",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179717",
-   "summary": "한국특허정보원은 개인, 소기업등 지식재산 정보가 필요한 다양한 계층을 대상으로 지식재산권과 관련된 폭넓은 교육기회를 제공하고자 「지식재산권 무료초청 교육」을 개최하오니, 관심있는 분들의 많은 참여를 부탁드립니다.",
-   "target": "청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업",
-   "regions": [],
-   "age": "예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-   "how": "",
-   "contact": "0269151551",
    "first_seen": "2026-11-10",
    "kind": "지원사업",
    "matched": []
